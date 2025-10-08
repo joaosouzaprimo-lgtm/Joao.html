@@ -1,0 +1,63 @@
+body{
+    color: white;
+    background: black;
+    margin: 0px;
+    font-family: "SUSE Mono", sans-serif;
+    margin-bottom: 10px;
+}
+
+header{
+    border-bottom: solid 2px limegreen;
+    padding: 15px;
+    font-size: 30px;
+    color: RGB(255, 255, 0); 
+} 
+
+.chamada{
+    background: RGB(62, 89, 47);
+    padding-bottom: 75px;
+    padding-top: 75px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
+
+h1{
+    font-size: 40px;
+}
+
+p{
+    font-size: 20px;
+}
+
+img{
+    height: 250px;
+}
+
+.categoria-videos{
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+. categoria{
+padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 50px;
+}
+
+.categoria-videos img{
+    opacity: 0.5;
+}
+
+.categoria-videos img:hover{
+    opacity: 1.0;
+    border: 3px solid purple;
+}
+
+.categoria h2 {
+     color: RGB(255, 255, 0);
+}
